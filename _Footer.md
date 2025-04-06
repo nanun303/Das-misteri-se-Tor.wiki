@@ -1,1 +1,1 @@
-[Karte von Peralis](https://github.com/nanun303/Das-misteri-se-Tor/wiki/Karte-von-Peralis)
+[Karte von Peralis](https://imgur.com/gallery/karte-von-peralis-iwFVGw4)
